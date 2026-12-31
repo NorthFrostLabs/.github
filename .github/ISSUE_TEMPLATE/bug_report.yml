@@ -1,0 +1,34 @@
+name: Bug report
+description: Show how a project behaves differently from what you expected.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional data. Keep account details and raw logs out of this report. For a possible vulnerability, follow the project's security policy or [request a private reporting channel](https://github.com/NorthFrostLabs/.github/blob/main/SECURITY.md).
+  - type: input
+    id: revision
+    attributes:
+      label: Version or commit
+      description: Include the project name if this report concerns another repository.
+      placeholder: "Example — Agent Skills 0.1.0"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the smallest example that shows the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual result
+      description: Describe what happened in your own words.
+    validations:
+      required: true

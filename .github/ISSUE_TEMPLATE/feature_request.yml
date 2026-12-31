@@ -1,0 +1,27 @@
+name: Feature request
+description: Explain a problem and how we could tell a change helped.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check for related requests before posting. Use fictional examples and leave out private information. Follow the project's security policy for vulnerabilities.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe who is affected and the current limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What result would help?
+      description: Explain what should change and how you would verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Mention workarounds or tradeoffs that matter.
