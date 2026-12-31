@@ -18,7 +18,7 @@ Tests at $49.99 and $50.01 both pass. Would you approve the change?
 
 The proposed comparison excludes exactly 5,000 cents. At that amount the customer pays a $5 fee. Restore <code>&gt;=</code> and add a test for equality.
 
-| Order | Fee before | Fee after |
+| Order | Proposed fee | Fixed fee |
 | ---: | ---: | ---: |
 | $49.99 | $5 | $5 |
 | **$50.00** | **$5** | **$0** |
@@ -30,20 +30,10 @@ The offline example checks every cent from $0 through $100. The proposed calcula
 
 ## Three reviews of the same checkout
 
-1. **[Code review](https://github.com/NorthFrostLabs/agent-skills/blob/main/skills/northfrost-secure-pr/examples/draft.json)** identifies the changed comparison, the customer impact and the missing test.
-2. **[Architecture review](https://github.com/NorthFrostLabs/agent-skills/blob/main/skills/northfrost-architecture-review/examples/draft.json)** recommends keeping the calculation on the device so checkout works offline and cart details stay local.
-3. **[Release planning](https://github.com/NorthFrostLabs/agent-skills/blob/main/skills/northfrost-release-commander/examples/draft.json)** proposes a patch, lists checks for the release owner and explains why rolling back would bring the bug back.
+1. **Code review.** Request a fix. Add a test for exactly $50, where the fee must be zero. Keep both neighboring tests.
+2. **Architecture review.** Calculate the fee on the device. The rule needs just the subtotal, so the checkout can work offline and keep cart details local.
+3. **Release planning.** Treat the fix as a patch. Verify all three subtotals before release. Rolling back to the faulty comparison would bring back the $5 charge.
 
-These are prewritten examples for human review. The script uses fictional inputs and runs locally without an AI service or a live checkout.
+These are worked examples using a fictional store. [Try the interactive version](https://frost9223.github.io/work/devpilot.html) to compare the proposed and corrected fees at each subtotal.
 
-## Run the example
-
-Place [Agent Skills](https://github.com/NorthFrostLabs/agent-skills) and [Agent Evals](https://github.com/NorthFrostLabs/agent-evals) in the same parent directory under their original repository names. From that directory, use Python 3.12 to run the [demo script](https://github.com/NorthFrostLabs/agent-evals/blob/main/demo.py).
-
-```sh
-python3 -I -B agent-evals/demo.py
-```
-
-The output includes the fee comparison and a summary of each review. The example uses only the Python standard library.
-
-[View the original requirement and patch](https://github.com/NorthFrostLabs/agent-skills/blob/main/skills/northfrost-secure-pr/examples/input.json) · [Explore the roadmap](https://github.com/NorthFrostLabs/.github/blob/main/ROADMAP.md)
+[Explore the roadmap](https://github.com/NorthFrostLabs/.github/blob/main/ROADMAP.md) · [Visit NorthFrost Labs](https://github.com/NorthFrostLabs)
