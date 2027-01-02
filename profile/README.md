@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/NorthFrostLabs/.github/blob/main/profile/cedar-cart.md"><strong>Demo</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/NorthFrostLabs/.github/blob/main/ROADMAP.md">Roadmap</a> &nbsp; · &nbsp;
-  <a href="https://github.com/orgs/NorthFrostLabs/repositories">Projects</a>
+  <a href="https://frost9223.github.io/">Portfolio</a>
 </p>
 
 ## What we build
@@ -22,18 +22,14 @@ We build tools that help developers review code, compare designs and plan releas
 
 ## Featured projects
 
-| Project | Where to start |
+| Project | What it helps developers do |
 | --- | --- |
-| [Agent Skills](https://github.com/NorthFrostLabs/agent-skills) | Compare drafts for a code review, a design decision and a release. |
-| [Agent Evals](https://github.com/NorthFrostLabs/agent-evals) | Explore 18 synthetic test cases, including three worked examples. |
-| [Enterprise Workflows](https://github.com/NorthFrostLabs/enterprise-workflows) | Check staged files, dependencies and release packages. |
-| [AI Policy](https://github.com/NorthFrostLabs/ai-policy) | See which actions need human approval and how we limit tool access. |
+| **Agent Skills** | Review a code change, compare designs and plan a release. |
+| **Agent Evals** | Test the tools on fictional cases with known answers. |
+| **Enterprise Workflows** | Check source files, dependencies and release packages for errors. |
+| **AI Policy** | Decide when a tool may act and when a person needs to review the decision. |
 
-## How we work
-
-We test changes with synthetic data, check failure cases and document how to roll back a release. The [next five skills](https://github.com/NorthFrostLabs/agent-skills/blob/main/proposals/README.md) are proposals under review.
-
-`Python 3.12`  `GitHub Actions`  `JSON Schema`  `SPDX 2.3`
+The source repositories are private. You can [try the shipping example](https://frost9223.github.io/work/devpilot.html) or [explore the five proposed skills](https://github.com/NorthFrostLabs/.github/blob/main/ROADMAP.md#proposed-skills) without signing in.
 
 ## Get in touch
 
